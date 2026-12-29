@@ -286,4 +286,4 @@ YuuComments 仍处于早期开发阶段。当前重点是可靠性、审核流�
 
 ## License / 许可证
 
-MIT License.
+本项目的自研代码采用 [MITNC-1.1（MIT + No Capture）](LICENSE) 许可。第三方内容保留原有许可。
